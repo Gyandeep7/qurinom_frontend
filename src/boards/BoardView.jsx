@@ -156,7 +156,7 @@ export default function BoardView() {
     drag(drop(ref));
     return (
       <div ref={ref} style={{ opacity: isDragging ? 0.5 : 1, background: 'white', borderRadius: 6, padding: 8, boxShadow: '0 1px 2px rgba(0,0,0,0.08)' }}>
-        <div onClick={onOpen} style={{ cursor: 'pointer' }}>{card.title}</div>
+        {/* <div onClick={onOpen} style={{ cursor: 'pointer' }}>{card.title}</div> */}
       </div>
     );
   }
